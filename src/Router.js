@@ -3,7 +3,7 @@ import {BrowserRouter,Routes,Route,useParams} from "react-router-dom";
 import HeaderComponent from "./components/headercomponent/HeaderComponent";
 import HomeComponent from "./components/homecomponent/HomeComponent";
 import DetalleSerie from "./components/detalleserie/DetalleSerie";
-import PersonajesComponent from "./personajescomponent/PersonajesComponent";
+import PersonajesComponent from "./components/personajescomponent/PersonajesComponent";
 import CreateComponent from "./components/createcomponent/CreateComponent";
 import UpdateComponent from "./components/updatecomponent/UpdateComponent";
 
